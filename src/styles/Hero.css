@@ -1,0 +1,49 @@
+.hero-container{
+    height: 100vh;
+    
+    background-image: url('../assets/bg_img.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-text{
+    padding-top: 10%;
+    width: 50%;
+
+    margin-left: 5vw;
+    
+}
+
+.hero-text span{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+
+
+.hero-text h2{
+    font-size: 80px;
+    color: aliceblue;
+    margin: 0;
+}
+
+
+
+.hero-text button{
+    padding: 15px 30px;
+    background-color: rgb(255, 0, 0);
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    font-weight:bolder;
+    
+    letter-spacing: 0.1rem;
+    border-radius: 0.3rem;
+    cursor: pointer;
+}
